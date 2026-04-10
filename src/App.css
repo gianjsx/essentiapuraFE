@@ -1,0 +1,599 @@
+@import "tailwindcss";
+
+.body {
+  background-color: #fcfff5;
+  min-height: 100vh;
+}
+.searchBarBody {
+  display: none;
+}
+.navBar {
+  width: 100%;
+  max-width: 100vw;
+  height: 5rem;
+  background-color: #dafdba;
+}
+.navBar-Content {
+  margin: auto 10%;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.navBar-Content-Logo a {
+  width: 50%;
+  display: flex;
+  height: 100%;
+  align-items: center;
+}
+
+.logo {
+  height: 6rem;
+}
+.logoName {
+  height: 2rem;
+}
+.navBar-Content-Menu {
+  display: flex;
+  justify-content: space-between;
+  /* background-color: white; */
+  width: 50%;
+  cursor: pointer;
+  font-family: Poppins;
+  font-size: 1.5rem;
+  letter-spacing: 0.12rem;
+}
+
+/* CARDS AND CARD */
+.card {
+  width: auto; /* Adjusts width dynamically */
+  height: auto; /* Adjusts height dynamically */
+  max-width: 300px; /* Limits the maximum width */
+  max-height: 340px;
+  min-height: 330px;
+  border: 1px solid white;
+  border-radius: 1.5rem;
+  box-shadow:
+    -5px 5px 10px rgba(0, 0, 0, 0.1),
+    /* Left shadow */ 5px 5px 10px rgba(0, 0, 0, 0.1),
+    /* Right shadow */ 0px 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  justify-content: center;
+}
+
+.appContainer {
+  margin: auto 10%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-bottom: 3rem;
+}
+
+.image-container {
+  width: 200px; /* Set a fixed width */
+  height: 200px; /* Set a fixed height */
+  object-fit: contain; /* Ensures the image fills the container without stretching */
+  border-radius: 10px; /* Optional: Adds rounded corners */
+  display: block; /* Prevents extra space below the image */
+}
+
+.inputSearch {
+  background-color: white;
+  border-radius: 0.5rem;
+  width: 100%;
+  height: 2.5rem;
+  padding: 0.5rem 1rem;
+  border: 0.8px solid black;
+}
+
+.brands {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1.7rem;
+  /* background-color: #82b0fa; */
+}
+.brands-image {
+  width: 100px; /* Set a fixed width */
+  height: 100px; /* Set a fixed height */
+  object-fit: contain; /* Ensures the image fills the container without stretching */
+  border: 1px solid black; /* Optional: Adds rounded corners */
+  display: block;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.brandContainer {
+  width: 100%;
+  padding-top: 1rem;
+}
+
+.cardImage {
+  padding-top: 0.6rem; /* background-color: aqua; */
+}
+.cardText {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  line-height: 1.4;
+  padding: 0.6rem 0.8rem;
+}
+
+.cardName {
+  font-family: sans-serif;
+  font-weight: 900;
+}
+.cardBrand {
+  font-family: sans-serif;
+  font-size: 1.1rem;
+}
+.cardPrice {
+  font-family: sans-serif;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+.cardIsActive {
+  font-family: sans-serif;
+  color: green;
+  font-weight: 600;
+}
+
+.divPricess {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.decantPrice {
+  color: green;
+  font-weight: 900;
+  font-size: 1rem;
+}
+
+.divContent {
+  display: flex;
+  gap: 2rem;
+}
+.divIamge {
+  width: 500px;
+  height: 500px;
+}
+.divIamge1 {
+  width: 600px;
+  height: 500px;
+  object-fit: contain;
+  border-radius: 10px; /* Optional: Adds rounded corners */
+  display: block;
+}
+.divText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.perfName {
+  font-size: 1.8rem;
+  font-weight: 650;
+}
+.perfBrand {
+  font-size: 1.5rem;
+  font-weight: 450;
+}
+.perfDesp {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.perfPrincing {
+  margin: 0.3rem 0rem;
+  display: flex;
+  gap: 2rem;
+}
+
+.perfPri {
+  font-size: 1.4rem;
+  color: rgb(2, 198, 2);
+  font-weight: 900;
+}
+
+.perfInfo {
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.active-link {
+  color: red; /* Change color when active */
+  font-weight: bold;
+  text-decoration: underline;
+  border: 2px solid rgb(109, 230, 93);
+  border-radius: 50%;
+}
+.BackBContent {
+  /* background-color: aqua; */
+  display: flex;
+  justify-content: center;
+  padding-bottom: 1rem;
+}
+
+.BackB {
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+}
+
+.perfumeNotes {
+  font-weight: 800;
+}
+
+.divPerfumeNotes {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.divWhats {
+  position: fixed;
+  right: 1rem;
+  bottom: 2rem;
+  width: 6rem;
+  height: 6rem;
+  cursor: pointer;
+}
+
+.formDiv1,
+.formDiv2 {
+  background-color: blanchedalmond;
+  height: auto;
+  display: flex;
+  width: 50%;
+  flex-direction: column;
+  gap: 1.2rem;
+  padding: 2rem 2rem;
+}
+
+.formDiv {
+  display: flex;
+  background-color: black;
+}
+input,
+textarea {
+  background-color: white;
+  width: 90%;
+  border-radius: 0.8rem;
+  padding: 0.2rem 0.8rem;
+}
+textarea {
+  height: 8rem;
+}
+
+.lblInput {
+  font-size: 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.bntSubmitPerfums {
+  width: 100%;
+  background-color: green;
+  border-radius: 0.5rem;
+  padding: 0.4rem 0rem;
+  border: none;
+  color: white;
+  font-size: 1.4rem;
+  letter-spacing: 0.2rem;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.lblDiff {
+  font-size: 1.3rem;
+  display: flex;
+}
+.chckbx {
+  font-size: 0.8rem;
+  background-color: aqua;
+}
+.cbxBrand {
+  background-color: white;
+  width: 90%;
+  border-radius: 0.8rem;
+
+  padding: 0.2rem 0.8rem;
+}
+.lblFile {
+  font-size: 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.inputFile {
+  width: 70%;
+  border-top-right-radius: 0.4rem;
+  border-bottom-right-radius: 0.4rem;
+}
+.btnFileInput {
+  background-color: #dafdba;
+  padding: 0.5rem 1rem;
+  border-top-right-radius: 0.4rem;
+  border-bottom-right-radius: 0.4rem;
+  cursor: pointer;
+}
+.TableContent {
+  padding: 3rcap 0rem;
+}
+.TableTitle {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  width: 100%;
+  text-align: center;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 1.5rem 0rem;
+  width: 100%;
+}
+
+th,
+td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #82b0fa;
+  color: white;
+  font-size: 1.1rem;
+}
+.btnUpdate,
+.btnDelete {
+  background-color: #82b0fa;
+  border-radius: 0.4rem;
+  border: none;
+  color: white;
+  padding: 0.5rem 2rem;
+  letter-spacing: 0.2rem;
+  cursor: pointer;
+}
+.btnUpdate {
+  background-color: #82b0fa;
+}
+.btnDelete {
+  background-color: #ff5959;
+}
+.tdActions {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+  justify-content: space-evenly;
+  width: 100%;
+}
+.tdName {
+  width: 60%;
+}
+
+.modalDiv {
+  background-color: white;
+  position: fixed;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  top: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContent {
+  height: auto;
+  width: auto;
+  background-color: beige;
+  padding: 2rem;
+}
+
+.modalText {
+  font-size: 2rem;
+}
+.modalBtn {
+  display: flex;
+  justify-content: space-around;
+}
+.modalContentContent {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.errorLbl {
+  font-size: 1rem;
+  color: red;
+  font-weight: 700;
+  letter-spacing: 0.1rem;
+}
+
+.contentAdminBrand {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  height: auto;
+  padding: 1rem 2rem;
+  /* background-color: #82b0fa; */
+  background-color: blanchedalmond;
+}
+.ContentFormBrand,
+.ContentTableBrand {
+  background-color: white;
+  width: 50%;
+  background-color: blanchedalmond;
+}
+
+.imgTable {
+  width: 30%;
+  height: 40%;
+  /* object-fit: cover; */
+  /* background-color: #82b0fa; */
+}
+.tableBrand {
+  /* width: 100%; */
+  /* border-collapse: collapse; */
+  table-layout: fixed;
+  background-color: white;
+}
+.divSearchBarHome {
+  display: flex;
+  justify-content: center;
+  /* background-color: #82b0fa; */
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.divSearch {
+  width: 90%;
+  font-size: 1.5rem;
+  position: relative;
+}
+
+.eraseSearchBoxText {
+  position: absolute;
+  right: 1rem;
+  cursor: pointer;
+  font-weight: bolder;
+}
+
+.loginContainer {
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  height: 100vh;
+  background-color: blanchedalmond;
+}
+
+.loginComponent {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  height: 20rem;
+}
+
+.inputtxtname {
+  background-color: white;
+  width: 100%;
+  border-radius: 0.8rem;
+  padding: 0.2rem 0.8rem;
+  border: #000 1.8px solid;
+}
+
+.btnLogin {
+  width: 100%;
+  background-color: green;
+  border-radius: 0.5rem;
+  padding: 0.4rem 0rem;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  letter-spacing: 0.2rem;
+  cursor: pointer;
+}
+
+.btnLogout {
+  width: 8rem;
+  height: 2rem;
+  padding: 0.3rem;
+  background-color: #ff5959;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  letter-spacing: 0.2rem;
+  cursor: pointer;
+}
+
+/* Mobile First Approach *+++++++++*+*+*+*+*+**++**+*+*+*++**++*+*+*+*+*+*+*+*+*+*+*+*/
+@media (max-width: 768px) {
+  /* Mobile Devices */
+
+  .divPerfumeNotes {
+    flex-direction: column;
+  }
+  .BackB {
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+  }
+  .inputSearch {
+    /* display: none; */
+  }
+
+  .navBar-Content-Logo {
+    /* background-color: aliceblue; */
+    display: flex;
+    width: 50%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .navBar-Content-Menu {
+    width: 50%;
+  }
+  .navBar-Content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .brands-image {
+    width: 80px;
+    height: 80px;
+  }
+  .brands {
+    background-color: #82b0fa;
+    display: none;
+    /* gap: rem; */
+  }
+  .divContent {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .divIamge1 {
+    width: 100%; /* Set a fixed width */
+    height: 250px; /* Set a fixed height */
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .image1 {
+    width: 70%;
+    height: 100%;
+  }
+  .divWhats {
+    position: fixed;
+    right: 1rem;
+    width: 4rem;
+    height: 4rem;
+    cursor: pointer;
+  }
+}
+
+@media (min-width: 768px) {
+  /* Tablets & Small Laptops */
+}
+
+@media (min-width: 1024px) {
+  /* Desktops */
+}
